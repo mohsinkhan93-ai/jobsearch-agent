@@ -2,10 +2,10 @@
 
 This repo is public, so do not put your phone number, email or home address here.
 
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
+- Name: Mohsin Khan
+- City: Karachi, Pakistan (looking for remote work)
+- Looking for: Junior Python, dotnet or backend developer jobs
+- Skills: Python, dotnet, SQL, Git, basic Rest api, basic FastAPI
+- Projects: A small library API built with FastAPI and SQLite, School Management Project in dotnet
+- Experience: 6 months of freelance Python scripting and dotnet techonology
 - Languages: Urdu, English
