@@ -65,3 +65,59 @@ Commit and push it, then submit your repo link in the classroom.
 - Drafts are saved in `applications/`, which stays on your computer and is not uploaded to GitHub.
 - This repo is public. Keep your phone number, email and address out of `profile.md`.
 - Free keys have daily limits. OpenRouter allows about 50 free requests a day, and one run uses around 5.
+
+
+## Agent Work
+
+Github Link:
+============
+https://github.com/mohsinkhan93-ai/jobsearch-agent.git
+
+Job Requirement URL That Agent Provide: 
+=======================================
+ - https://himalayas.app/companies/canonical/jobs/junior-software-developer-observability-9517049738
+
+Experience Level Required For Job:
+==================================
+ - Entry-Level
+
+Education Required For Job: 
+===========================
+ - Bechelors
+
+Skills Required For Job: 
+=========================
+Python, Go, Linux, Kubernetes, OpenStack, Juju, Grafana, Debian Packaging, SNAP Software, Distributed Systems, Containers, Virtual Machine, Cloud Native, Ubuntu, Obervability, Monitoring, Cloud Computing, Open Source Software, Debian
+
+
+
+Job Requirement:
+================
+
+Core Responsibilities:
+=======================
+We are hiring a Junior developer with a proven track record in Python and/or Go. As part of the Observability team, you will develop a cloud-native monitoring stack that composes best-in-class open-source monitoring tools. The stack is opinionated, resilient, and scalable, providing deep insights out of the box. The user experience is polished and seamless for the end-users, and its administrators will enjoy smooth, lightweight Day 1 and Day 2 operations.
+
+What Agent Says:
+================
+**Why it fits your profile**  
+=============================
+- The posting is marked **Entry‑level**, which matches your goal of a junior/python or .NET role.  
+- It is a fully remote position, fitting your preference for remote/international work from Karachi.  
+- Your skills (Python, C#, SQL, LINQ, Git, basic REST API, FastAPI) and freelance 6‑month experience align with the kind of junior backend work Canonical is looking for.  
+- Your projects (FastAPI library API, .NET School Management system) demonstrate the hands‑on experience expected at this level.
+
+**What is missing / potential gap**  
+===================================
+- The role may involve observability tools (e.g., Prometheus, Grafana, logging pipelines). Your profile lists “basic” REST API and FastAPI experience but does not mention monitoring/observability stacks. If the description requires specific observability tech, you may need to highlight your willingness to learn those tools.
+
+
+Issues with the Job Post and Agent:
+===================================
+
+The main issue is that my current skill set includes Python, C#, SQL, LINQ, Git, basic REST APIs, and FastAPI. However, the job posting requires a much broader range of technologies and skills, such as Containers, Linux, Kubernetes, OpenStack, Juju, and Grafana, which I currently lack experience with.
+
+Another concern is the job's geographical eligibility. The posting states that the role is remote but limited to the EMEA and Americas regions, meaning candidates from Pakistan may not be eligible.
+
+
+

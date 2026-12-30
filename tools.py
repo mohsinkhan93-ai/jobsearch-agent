@@ -19,9 +19,9 @@ def read_profile() -> str:
 
 
 def search_jobs(keyword: str) -> str:
-    """Find live remote jobs open to people in Pakistan. Source: himalayas.app, free, no key needed."""
+    """Find live remote jobs open to people in UK. Source: himalayas.app, free, no key needed."""
     r = requests.get("https://himalayas.app/jobs/api/search",
-                     params={"q": keyword, "country": "PK"}, timeout=30)
+                     params={"q": keyword, "country": "UK"}, timeout=30)
     r.raise_for_status()
     jobs = [j for j in r.json()["jobs"] if "18+" not in j["title"]][:6]  # few, to fit free model limits
     if not jobs:
@@ -30,8 +30,8 @@ def search_jobs(keyword: str) -> str:
     for j in jobs:
         level = ", ".join(j.get("seniority") or ["not stated"])
         lines.append(f"- {j['title']} at {j['companyName']} | level: {level} | {j['guid']}\n"
-                     f"  {(j.get('excerpt') or '')[:300]}")
-    return "Jobs open to Pakistan, from himalayas.app:\n" + "\n".join(lines)
+                     f"  {(j.get('excerpt') or '')[:3000]}")
+    return "Jobs open to the UK, from himalayas.app:\n" + "\n".join(lines)
 
 
 def save_application(company: str, job_title: str, url: str, letter: str) -> str:
@@ -64,7 +64,7 @@ def describe(name, description, **arguments):
 
 TOOLS = [
     describe("read_profile", "Read the user's skills, experience and what job they want."),
-    describe("search_jobs", "Search live remote jobs that are open to people in Pakistan.", keyword="One or two words, e.g. 'python'"),
+    describe("search_jobs", "Search live remote jobs that are open to people in UK.", keyword="One or two words, e.g. 'python','dotnet', 'sql', 'oracle', '.Net' "),
     describe("save_application", "Save a draft application letter and add it to the tracker. Does not send it.",
              company="Company name", job_title="Job title", url="Link to the job", letter="The full draft letter"),
 ]
