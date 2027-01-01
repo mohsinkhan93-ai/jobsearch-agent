@@ -1,7 +1,7 @@
 """A job-hunting agent: a model, three tools, and a loop.
 
 Run:  uv run agent.py
-      uv run agent.py "your own question here" 
+      uv run agent.py "your own question here"
 """
 import json
 import os
